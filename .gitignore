@@ -1,0 +1,11 @@
+android/build_out/
+cloudflare-worker/
+desktop/
+*.apk
+*.idsig
+*.keystore
+*.jks
+*.so
+.env
+.DS_Store
+Thumbs.db
