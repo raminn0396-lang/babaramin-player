@@ -17,6 +17,10 @@
 
 </div>
 
+> **✈️ 100% No-Internet / On-Device AI:** Runs completely on your own phone — **zero internet connection needed** (works even in Airplane Mode!), no VPN, no servers, and no API keys!
+>
+> **✈️ کارکرد کاملاً بدون اینترنت (حتی در حالت هواپیما!):** تمام پردازش‌ها **مستقیماً با قدرت خود گوشی شما** انجام می‌شود و **اصلاً نیازی به اینترنت ندارد** — بدون اینترنت، بدون فیلترشکن و بدون کلید API!
+
 ---
 
 <a name="english"></a>
