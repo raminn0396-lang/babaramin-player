@@ -45,7 +45,7 @@ The app listens to the movie audio using **TinyASR** (on-device speech recogniti
 | 🔒 **Zero Tracking & Zero API Keys** | Everything runs locally on your ARM64 CPU/GPU. Your videos never leave your phone. |
 
 ### 📥 Quick Install (Android)
-1. Go to [**Releases**](https://github.com/raminn0396-lang/babaramin-player/releases/latest) and download **`BabaRamin_MoviePlayer_v3.3_MX.apk`**.
+1. Go to [**Releases**](https://github.com/raminn0396-lang/babaramin-player/releases/latest) and download **`BabaRamin_MoviePlayer_v3.7_MX.apk`**.
 2. Install on any Android 8.0+ (ARM64) device.
 3. Grant video folder permission to see all your phone folders with live thumbnails — or tap **`📂 انتخاب دستی`** (Manual Pick) anytime!
 
@@ -76,7 +76,7 @@ The app listens to the movie audio using **TinyASR** (on-device speech recogniti
 - **⏱️ شمارش معکوس هوشمند (۵، ۴، ۳، ۲، ۱):** برای اینکه از همان ثانیه اول فیلم، زیرنویس آماده و هماهنگ نمایش داده شود.
 
 ### 📥 راهنمای نصب سریع
-1. از بخش [**Releases**](https://github.com/raminn0396-lang/babaramin-player/releases/latest) فایل **`BabaRamin_MoviePlayer_v3.3_MX.apk`** را دانلود و نصب کنید.
+1. از بخش [**Releases**](https://github.com/raminn0396-lang/babaramin-player/releases/latest) فایل **`BabaRamin_MoviePlayer_v3.7_MX.apk`** را دانلود و نصب کنید.
 2. با تایید دسترسی ویدیوها، تمام پوشه‌های فیلم گوشی با پیش‌نمایش واقعی نمایش داده می‌شوند (یا از دکمه `انتخاب دستی` استفاده کنید).
 3. روی هر ویدیو بزنید و از تماشای فیلم با زیرنویس هوشمند آفلاین لذت ببرید!
 
